@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Helldivers 2 Proton Fix
+Comment=Installs Proton 11.0-2e and sets Helldivers 2 to use it
+Icon=steam
+Terminal=false
+Exec=bash -c "curl -fsSL https://raw.githubusercontent.com/leehowley3/HDIIProtonPatch/main/hd2-proton-fix.sh -o /tmp/hd2-proton-fix.sh || { zenity --error --title='Helldivers 2 Proton Fix' --text='Could not download the fix. Check your internet connection.'; exit 1; }; bash /tmp/hd2-proton-fix.sh"
